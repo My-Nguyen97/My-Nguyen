@@ -53,3 +53,16 @@ I provided the instructor's feedback on my Stage 1 engagement brief, followed by
 I reviewed the AI recommendations and added a dated revision to my engagement brief. I included the numerical constraints, crop revenues, fertilizer costs, wage rates, diminishing-returns rates, labor feasibility calculations, and a falsifiability threshold.
 
 I preserved my original committed hypothesis. The AI was used to critique the reasoning and assist with calculations, not to produce an optimized planting mix. Excel Solver has not been run.
+## Marginal analysis workbook — November 30–December 1, 2026
+
+**Tool:** ChatGPT / Codex
+
+**Main prompt:** “Generate the actual downloadable model.xlsx now from the committed marginal-analysis specification in the conversation. Include five sheets, named ranges, formulas, charts, acceptance tests, independent checks, and instructions for desktop Solver. Preserve transparency about unrun desktop Solver/manual audit and any discrepancies.”
+
+**Follow-up work:** Requested guidance on Mac Excel Solver setup, shared screenshots to troubleshoot a fractional result, and reviewed validation results and the Farm Profit Lab comparison.
+
+**AI assistance:** Generated the workbook, provided troubleshooting guidance, interpreted results, and drafted audit wording.
+
+**Checks I performed:** Ran desktop Solver from 0/0/0 and 20/0/0, compared sixth-bed tomato marginal cost with the Lab, changed and restored a labor input, and spot-checked named ranges and formulas.
+
+**Result:** Both final Solver runs returned 10/20/30 beds and $42,761.66 profit. Two acceptance failures remain documented because first price–MC crossings differ from standalone total-profit maxima.
