@@ -263,8 +263,16 @@ The finished workbook must report:
 
 ## Audit findings
 
-Pending workbook generation and testing.
+Desktop Excel Solver was run using GRG Nonlinear with integer constraints enabled and Integer Optimality set to 0%. Starting from both 0/0/0 and 20/0/0 produced 10 tomato beds, 20 carrot beds, and 30 mesclun beds, with seasonal profit of $42,761.66. The initial run returned a fractional tomato quantity; after checking settings and rerunning, the integer solution was obtained.
 
-Audit findings will be recorded after the workbook has been generated. The audit will include the one-bed tomato hand calculation, comparison with the Farm Profit Lab, Solver results from two starting points, acceptance criteria verification, named-range and formula inspection, deliberate validation failure testing, and identification of the tomato marginal-cost dip.
+The final plan uses 60 of 64 beds and approximately 5,277.22 of 6,480 available labor hours. The profit is within the published $5 tolerance of $42,762.
 
-No audit checks have been completed at the time of this specification.
+The Farm Profit Lab showed approximately $3,894 additional profit from the sixth tomato bed. Subtracting this from $8,800 revenue gives approximately $4,906 marginal cost, matching the workbook’s $4,906.275 within display rounding.
+
+Changing TOM_HRS from 2.5 to 3 caused the one-bed tomato labor validation to fail. Restoring 2.5 returned it to PASS. Named ranges TOM_HRS, TOM_Q, and PROFIT were spot-checked in Name Manager. The tomato labor formula includes the exponential diminishing-returns term, and the Optimization profit cell links to the Cost Structure calculation.
+
+The workbook displays 18 of 20 acceptance checks passing, zero formula errors in the monitored ranges, and a passing independent sixth-bed tomato marginal-cost check.
+
+Two acceptance discrepancies remain unresolved. The Farm Profit Lab labels the first price–marginal-cost crossings at 10 carrot beds and 6 mesclun beds. The workbook instead tests the standalone total-profit maxima, which are 20 and 30 beds. These measures differ because marginal cost falls after the transition to cheaper temporary labor. The specification conflates crossings with profit maxima. Both failed checks remain visible; targets were not changed to force a pass.
+
+The tomato marginal-cost dip occurs between beds 5 and 6 as labor moves from the higher owner hourly rate toward the lower temporary rate.
