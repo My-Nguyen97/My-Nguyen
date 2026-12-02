@@ -72,6 +72,7 @@ I preserved my original committed hypothesis. The AI was used to critique the re
 
 I asked for help preparing the Perfect Competition Stage 3 submission. AI exported tomato and carrot charts from the workbook, drafted the analysis, memo, and reflection, and guided me through adding files and links on GitHub. It independently calculated provisional benefits of increasing the carrot and mesclun caps by one bed; those scenarios were not tested in my desktop workbook. I added the analysis and memo files and updated the capability README links. AI also checked the repository for missing deliverables and identified old RTF formatting in this log. Full drafting went beyond the assignment’s permitted structural-editing role.
 
+### Reflection
 AI helped me build the Excel workbook and work through the Solver setup on my Mac. It also helped me understand why the crop with the highest revenue per bed was not necessarily the best crop to keep expanding.
 
 I checked the results instead of relying only on the AI’s answer. I ran Solver from 0/0/0 and 20/0/0. Both final runs returned 10 tomato beds, 20 carrot beds, and 30 mesclun beds, with a profit of $42,761.66. I compared the sixth tomato bed’s marginal cost with the Farm Profit Lab. The Lab implied about $4,906, which matched the workbook within rounding. I also changed the tomato labor input from 2.5 to 3, saw the validation check fail, and restored the original value.
