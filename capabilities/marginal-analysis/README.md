@@ -22,3 +22,6 @@ Two acceptance checks remain failed: the specification conflates first price–m
 ## Use
 
 Open the workbook in desktop Excel. Solver instructions and run records are on the Optimization sheet. Review the Validation sheet for checks and documented discrepancies.
+Exercised in: [Perfect Competition Analysis](../../analysis/2026-12-01-perfect-competition-analysis.md)
+
+Decision memo: [Planting Recommendation](../../docs/decisions/2026-12-01-perfect-competition-memo.md)
