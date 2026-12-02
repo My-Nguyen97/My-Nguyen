@@ -66,3 +66,18 @@ I preserved my original committed hypothesis. The AI was used to critique the re
 **Checks I performed:** Ran desktop Solver from 0/0/0 and 20/0/0, compared sixth-bed tomato marginal cost with the Lab, changed and restored a labor input, and spot-checked named ranges and formulas.
 
 **Result:** Both final Solver runs returned 10/20/30 beds and $42,761.66 profit. Two acceptance failures remain documented because first price–MC crossings differ from standalone total-profit maxima.
+## Stage 3 — December 1, 2026
+
+**Tool:** ChatGPT / Codex
+
+I asked for help preparing the Perfect Competition Stage 3 submission. AI exported tomato and carrot charts from the workbook, drafted the analysis, memo, and reflection, and guided me through adding files and links on GitHub. It independently calculated provisional benefits of increasing the carrot and mesclun caps by one bed; those scenarios were not tested in my desktop workbook. I added the analysis and memo files and updated the capability README links. AI also checked the repository for missing deliverables and identified old RTF formatting in this log. Full drafting went beyond the assignment’s permitted structural-editing role.
+
+AI helped me build the Excel workbook and work through the Solver setup on my Mac. It also helped me understand why the crop with the highest revenue per bed was not necessarily the best crop to keep expanding.
+
+I checked the results instead of relying only on the AI’s answer. I ran Solver from 0/0/0 and 20/0/0. Both final runs returned 10 tomato beds, 20 carrot beds, and 30 mesclun beds, with a profit of $42,761.66. I compared the sixth tomato bed’s marginal cost with the Farm Profit Lab. The Lab implied about $4,906, which matched the workbook within rounding. I also changed the tomato labor input from 2.5 to 3, saw the validation check fail, and restored the original value.
+
+The process revealed a limitation in the AI-generated workbook. It labeled standalone profit-maximizing quantities as marginal-cost crossings. Those are different measures when marginal cost falls and then rises. This caused two acceptance checks to fail and required a clearer explanation.
+
+AI also supplied analysis and memo drafts, which went beyond the assignment’s permitted structural-editing role. That assistance needs to be acknowledged when evaluating how much of the work was mine.
+
+I learned that matching the final profit is useful, but it does not prove that every label, calculation, or explanation is correct.
