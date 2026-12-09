@@ -71,6 +71,17 @@ I checked the results instead of relying only on the AI’s answer. I ran Solver
 
 The process revealed a limitation in the AI-generated workbook. It labeled standalone profit-maximizing quantities as marginal-cost crossings. Those are different measures when marginal cost falls and then rises. This caused two acceptance checks to fail and required a clearer explanation.
 
+
 AI also supplied analysis and memo drafts, which went beyond the assignment’s permitted structural-editing role. That assistance needs to be acknowledged when evaluating how much of the work was mine.
 
 I learned that matching the final profit is useful, but it does not prove that every label, calculation, or explanation is correct.
+
+## Economic research paper — December 8, 2026
+
+**Tool:** ChatGPT / Codex
+I used AI to check calculations, create figures, organize files, and draft the paper. The drafting exceeded the assignment’s permitted AI role. The pricing examples use hypothetical costs, and customer responses to a price increase have not been tested.
+
+### Reflection
+I chose this topic because rising costs affect my bánh mì business, where I have kept the price at $15. I provided the business context and used AI extensively to research the issue, develop pricing examples, draft the paper, and prepare the figures.
+
+One limitation was that the pricing examples used hypothetical costs rather than my actual expenses. Those examples show possible outcomes, but they do not establish the right price for my business. I have not tested how customers would respond to a price increase. Before acting on the recommendation, I would need to check my actual costs and customer demand.
